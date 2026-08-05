@@ -1,16 +1,16 @@
-## Hi there 👋
+Olá, eu sou o Lucas Aquino 👋
 
-<!--
-**lucas-aquino-dev/lucas-aquino-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação - 1º semestre na Cruzeiro do Sul Virtual
+📍 Valparaíso de Goiás - GO
 
-Here are some ideas to get you started:
+> Documentando aqui minha jornada do zero até o primeiro estágio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+O que estou aprendendo agora:
+- Desenvolvimento de Carreira e Imagem Profissional
+
+ 📫 Como me encontrar:
+- LinkedIn:Em construção 
+- Email: lucasdevaquino[at]gmail.com
+
+---
+*Esse perfil é meu portfólio vivo desde o primeiro dia de faculdade.*
