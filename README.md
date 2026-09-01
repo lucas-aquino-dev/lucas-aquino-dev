@@ -9,7 +9,7 @@ O que estou aprendendo agora:
 - Desenvolvimento de Carreira e Imagem Profissional
 
  📫 Como me encontrar:
-- LinkedIn:Em construção 
+- LinkedIn: https://www.linkedin.com/in/lucas-aquino-229782428/ 
 - Email: lucasdevaquino[at]gmail.com
 
 ---
